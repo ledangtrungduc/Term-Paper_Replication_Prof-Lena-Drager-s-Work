@@ -9,10 +9,9 @@
 ---
 
 ## 📖 Project Overview
-This repository contains the replication and extension of the foundational study by Prof. Lena Dräger, Michael J. Lamla, and Damjan Pfajfar (2016). The project investigates whether the general public and professional forecasters form macroeconomic expectations that are consistent with core economic theories: The Fisher Equation, The Phillips Curve, and The Taylor Rule.
+This repository contains the replication and extension of the foundational study by Prof. Lena Dräger, Michael J. Lamla, and Damjan Pfajfar (2016). The primary focus of this project is to investigate whether U.S. households form macroeconomic expectations that are consistent with core economic theories: The Fisher Equation, The Phillips Curve, and The Taylor Rule.
 
-Building upon the original framework, this analysis extends the timeframe to cover 1986–2025, capturing critical periods including the COVID-19 pandemic. It incorporates Survey of Professional Forecasters (SPF) data to contrast household expectations against professional estimates. Furthermore, the paper evaluates how central bank communication strategies (the sender channel) and media news (the receiver channel) impact the theoretical consistency of these economic expectations.
-
+Building upon the original framework, this analysis extends the timeframe of the U.S. consumer micro-data to cover 1986–2025, capturing critical economic periods including the COVID-19 pandemic. While the core analysis heavily centers on the general public, it incorporates Survey of Professional Forecasters (SPF) data to serve as a benchmark, contrasting household expectations against professional estimates. Furthermore, the paper evaluates how central bank communication strategies (the sender channel) and media news (the receiver channel) uniquely impact the theoretical consistency of U.S. households' economic expectations.
 ## 📂 Repository Structure
 This repository includes the cleaned datasets and Stata scripts required to reproduce the analysis. It is structured into two main components: the general household analysis and the Survey of Professional Forecasters (SPF) extension.
 
