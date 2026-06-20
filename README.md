@@ -9,44 +9,42 @@
 ---
 
 ## 📖 Project Overview
-This repository contains the replication and extension of the study by Prof. Lena Dräger, Michael J. Lamla, and Damjan Pfajfar (2016). The project investigates whether the general public and professional forecasters form macroeconomic expectations that are consistent with core economic theories:
-1. **The Fisher Equation** (Income and GDP)
-2. **The Phillips Curve**
-3. **The Taylor Rule**
+This repository contains the replication and extension of the foundational study by Prof. Lena Dräger, Michael J. Lamla, and Damjan Pfajfar (2016). The project investigates whether the general public and professional forecasters form macroeconomic expectations that are consistent with core economic theories: The Fisher Equation, The Phillips Curve, and The Taylor Rule.
 
-Building upon the original framework, this term paper **extends the analysis timeframe to cover 1986–2025** (including the COVID-19 pandemic period) and incorporates data from the **Survey of Professional Forecasters (SPF)** to contrast household expectations with professional estimates. It also evaluates how central bank communication strategies (sender channel) and media news (receiver channel) impact the theoretical consistency of these expectations.
+Building upon the original framework, this analysis extends the timeframe to cover 1986–2025, capturing critical periods including the COVID-19 pandemic. It incorporates Survey of Professional Forecasters (SPF) data to contrast household expectations against professional estimates. Furthermore, the paper evaluates how central bank communication strategies (the sender channel) and media news (the receiver channel) impact the theoretical consistency of these economic expectations.
 
 ## 📂 Repository Structure
-Due to GitHub's file size limitations and data redistribution policies regarding large-scale micro-data, the raw `.dta` and `.xlsx` files are **not** included in this repository. 
+This repository includes the cleaned datasets and Stata scripts required to reproduce the analysis. It is structured into two main components: the general household analysis and the Survey of Professional Forecasters (SPF) extension.
 
-* `Termpaper_SPF_Ledangtrungduc.do`: The comprehensive Stata do-file containing all steps for data cleaning, merging, variable construction (e.g., extracting 12-month rolling averages, identifying consistency dummy variables), and the Probit regression models.
-* `Termpaper_Ledangtrungduc_21523002.docx`: The full academic term paper detailing the theoretical background, methodology, empirical results, and discussion.
-* `README.md`: This documentation file.
+*   `TermPaper_Ledangtrungduc.dta`: The processed dataset containing micro-data for the general household analysis.
+*   `TermPaper_Ledangtrungduc.do`: The primary Stata script for analyzing the household dataset, generating consistency dummies, and executing Probit regression models.
+*   `Term_paper_SPF.dta`: The processed dataset for the Survey of Professional Forecasters (SPF).
+*   `Termpaper_SPF_Ledangtrungduc.do`: The Stata script specifically dedicated to processing, merging, and analyzing the SPF data.
+*   `Termpaper_Ledangtrungduc_21523002.docx`: The comprehensive academic paper detailing the theoretical background, methodology, empirical results, and discussion.
+*   `README.md`: This documentation file.
 
-## 📊 Data Availability & Replication Instructions
-To fully replicate this study, you will need to gather data from the following public and institutional sources:
+## 📊 Data Sources
+The cleaned `.dta` files provided in this repository were compiled using raw datasets from the following public and institutional sources:
 
-1. **Michigan Survey of Consumers:** Micro-data covering monthly expectations of U.S. households on inflation, unemployment, and interest rates.
-2. **Survey of Professional Forecasters (SPF):** Maintained by the Federal Reserve Bank of Philadelphia (used for the GDP Fisher Equation extension).
-3. **FRED Database (St. Louis Fed):** Macroeconomic time-series variables including CPI, 3-Month Treasury Bill (TB3MS), Unemployment Rate, and Oil Price Growth.
+*   **Michigan Survey of Consumers:** Micro-data covering the monthly expectations of U.S. households regarding inflation, unemployment, and interest rates.
+*   **Survey of Professional Forecasters (SPF):** Maintained by the Federal Reserve Bank of Philadelphia, utilized for the GDP Fisher Equation extension.
+*   **FRED Database (St. Louis Fed):** Macroeconomic time-series variables including the CPI, 3-Month Treasury Bill (TB3MS), Unemployment Rate, and Oil Price Growth.
 
-**Replication Steps:**
-1. Download the raw datasets from the sources listed above.
-2. Ensure the raw files are placed in your working directory.
-3. Open `Termpaper_SPF_Ledangtrungduc.do` in Stata.
-4. Modify the working directory (`cd`) at the beginning of the script to match your local folder path.
-5. Run the script to execute the data merging process, generate consistency variables, and output the time-series plots and regression results.
+## ⚙️ Replication Instructions
+To replicate the results, you can directly use the datasets provided in this repository:
+
+1.  Clone or download this repository to your local machine.
+2.  Ensure both `.dta` files and `.do` files are placed within your designated local working directory.
+3.  **For Household Analysis:** Open `TermPaper_Ledangtrungduc.do` using Stata. Modify the working directory path (`cd`) at the very beginning of the script to match your local environment, then run the script.
+4.  **For SPF Analysis:** Open `Termpaper_SPF_Ledangtrungduc.do` using Stata. Modify the working directory path (`cd`) accordingly, and execute the script.
 
 ## 🚀 Methodology Highlights
-* **Consistency Definitions:** Extracted qualitative and quantitative responses to define binary dummy variables representing alignment with the Fisher Equation, Phillips Curve, and Taylor Rule.
-* **Communication Dummies:** Tracked major Fed milestones (e.g., 1994 Federal Funds target announcement, 2012 Explicit 2% Target, and the 2020 COVID-19 new financing announcement).
-* **Estimation:** Applied Probit regression models controlling for household socio-demographic characteristics (gender, age, income, education, etc.) to estimate Average Marginal Effects (AMEs).
+*   **Consistency Definitions:** Extraction of qualitative and quantitative survey responses to construct binary dummy variables representing alignment with the Fisher Equation, Phillips Curve, and Taylor Rule.
+*   **Communication Dummies:** Tracking of major Federal Reserve milestones, including the 1994 Federal Funds target announcement, the 2012 Explicit 2% Target, and the 2020 COVID-19 emergency financing interventions.
+*   **Estimation Strategy:** Application of Probit regression models, controlling for household socio-demographic characteristics (gender, age, income, education) to estimate Average Marginal Effects (AMEs).
 
 ## 💡 Key Findings
-* **Theory Alignment:** U.S. households demonstrate the highest consistency with the Fisher Equation (approx. 45.4%), followed by the Phillips Curve (24.2%) and the Taylor Rule (12.76%). Professional forecasters exhibit substantially higher theoretical alignment over time.
-* **Sender Channel (Fed Communication):** Specific communication milestones, such as the introduction of the explicit 2% inflation target in 2012 and emergency COVID-19 announcements, significantly improved consistency with the Fisher Equation and Phillips Curve.
-* **Receiver Channel (News):** Asymmetric effects of news were observed. Exposure to negative economic news (high inflation, rising unemployment) strongly disrupted consumers' theoretical consistency, whereas positive news generally supported it.
-
-## 📚 References
-* Dräger, L., Lamla, M. J., & Pfajfar, D. (2016). *Are survey expectations theory-consistent? The role of central bank communication and news.* European Economic Review, 85, 84-111.
-* For the full list of references, please consult the uploaded Term Paper document.
+*   **Theory Alignment:** U.S. households demonstrate the highest consistency with the Fisher Equation (approx. 45.4%), followed by the Phillips Curve (24.2%) and the Taylor Rule (12.76%). 
+*   **Professional Divergence:** As anticipated, professional forecasters exhibit a substantially higher and more stable degree of theoretical alignment over time compared to the general public.
+*   **The Sender Channel:** Specific Fed communication milestones, notably the introduction of the explicit 2% inflation target in 2012 and the COVID-19 announcements, significantly enhanced public consistency with the Fisher Equation and Phillips Curve.
+*   **The Receiver Channel:** The impact of media news is highly asymmetric. Exposure to negative economic news (e.g., surging inflation, rising unemployment) strongly disrupts consumers' theoretical consistency, whereas positive economic news generally reinforces it.
